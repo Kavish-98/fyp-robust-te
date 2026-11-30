@@ -1,0 +1,13 @@
+# Pinned so every result in the thesis can be reproduced with the same library versions.
+# Tested together on 29 Nov 2026. Change a pin only on purpose, and note it in the log.
+numpy==2.5.5
+pandas==3.1.1
+scipy==1.18.1
+networkx==3.7
+matplotlib==3.11.2
+cvxpy==1.9.4
+highspy==1.16.0
+gymnasium==1.4.0
+torch==2.15.0
+stable-baselines3==2.9.2
+pytest==9.2.0
